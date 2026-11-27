@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тестовая страница</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #243047;
+      background: #f2f5fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header, footer { width: 100%; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 18px max(24px, calc((100% - 1000px) / 2));
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .brand { color: #243047; font-weight: 700; text-decoration: none; }
+    nav { display: flex; gap: 20px; }
+    nav a { color: #667085; text-decoration: none; }
+    nav a:hover { color: #4263eb; }
+
+    .content {
+      flex: 1;
+      width: 100%;
+      display: grid;
+      place-items: center;
+      padding: 40px 24px;
+    }
+
+    main {
+      width: min(100%, 620px);
+      padding: 40px;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      background: white;
+      box-shadow: 0 18px 50px #24304714;
+      text-align: center;
+    }
+
+    .icon { font-size: 48px; }
+    h1 { margin: 16px 0 10px; font-size: clamp(28px, 6vw, 40px); }
+    p { margin: 0; color: #667085; line-height: 1.6; }
+
+    main a {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: #4263eb;
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    main a:hover { background: #364fc7; }
+
+    footer {
+      padding: 18px 24px;
+      color: #667085;
+      background: white;
+      border-top: 1px solid #e2e8f0;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 520px) {
+      header { align-items: flex-start; flex-direction: column; }
+      nav { flex-wrap: wrap; gap: 14px; }
+      main { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home">📷 Семейный фотоархив</a>
+    <nav aria-label="Основная навигация">
+      <a href="#home">Главная</a>
+      <a href="#photos">Фотографии</a>
+      <a href="#about">О проекте</a>
+    </nav>
+  </header>
+
+  <div class="content" id="home">
+    <main>
+      <div class="icon" aria-hidden="true">📷</div>
+      <h1>Семейный фотоархив</h1>
+      <p>Тестовая страница готова. Здесь можно будет собирать и просматривать любимые семейные фотографии.</p>
+      <a href="#photos">Начать просмотр</a>
+    </main>
+  </div>
+
+  <footer>Семейный фотоархив · Сделано с заботой о воспоминаниях</footer>
+</body>
+</html>
